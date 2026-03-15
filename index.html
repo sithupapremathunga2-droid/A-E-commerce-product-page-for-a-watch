@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" />
+    <title>SNP Store</title>
+</head>
+<body>
+    <header>
+        <h1>SNP</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            
+        </nav>
+        <div  class="icons">
+        <ul>
+            <li><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search-icon lucide-search"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg></a></li>
+            <li><a href="#profile"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-icon lucide-user"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></a></li>
+            <li><a href="#shopping-cart"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart-icon lucide-shopping-cart"><path d="M6 6h15l-1.5 9h-13z"/><circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg></a></li>
+        </ul>
+        </div>
+    </header>
+    <main>
+        <div class="breadcrumb">
+                <a href="#">Home /</a> <a href="#">Watches /</a> <a href="#">Series One /</a> <a href="#">Midnight Black</a>
+        </div>
+        <div id="profile" class="slide-modal">
+            <div class="slide-modal-content">
+                <a href="#" class="modal-close">×</a>
+                <h2>Profile</h2>
+                <svg class="profile-img" xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-user-icon lucide-circle-user"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"/></svg>
+                <p>Name: John Doe</p>
+                <p>Email: john.doe@example.com</p> 
+                <p>Phone: (123) 456-7890</p>
+            </div>
+        </div>
+        <div id="shopping-cart" class="slide-modal">
+            <div class="slide-modal-content">
+                <a href="#" class="modal-close">×</a>
+                <h2>Shopping Cart</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Quantity</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Product 1</td>
+                            <td>1</td>
+                            <td>$19.99</td>
+                        </tr>
+                        <tr>
+                            <td>Product 2</td>
+                            <td>2</td>
+                            <td>$29.99</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <!-- Main content goes here -->
+        <div class="Product">
+            <div class="main-product">
+                <div class="product-images">
+                    <div class="main-image">
+                        <img src="watch.jpg" alt="Product Image">
+                    </div>
+                    <div class="thumbnail-images">
+                        <img src="s-watch.jpg" alt="Thumbnail 1">
+                        <img src="s-watch.jpg" alt="Thumbnail 2">
+                        <img src="s-watch.jpg" alt="Thumbnail 3">
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h2>Series One - Midnight Black</h2>
+                    <ul>
+                        <li>★★★★★ 4.9</li>
+                        <li>In Stock</li>
+                        <li>Free Shipping</li>
+                    </ul>
+                    <hr>
+                    <span class="price"><p>$199.99</p><p>$299.99</p></span>
+                    
+                    <div class="color">
+                        <p>Colors: Midnight Black, Silver, Gold</p>
+                        <div class="color-box Midnight"></div>
+                        <div class="color-box Silver"></div>
+                        <div class="color-box Gold"></div>
+                    </div>
+                    <p>This is a description of the product. It highlights the features and benefits of the item.</p>
+                    <button class="add-to-cart">Add to Cart - $199.99</button>
+                </div>
+            </div>
+            <div class="promotion">
+                <h2>Special Offer!</h2>
+                <p>Get 20% off on your first order. Use code: WELCOME20</p>
+                <div class="Promo-card">
+                    <div class="card">
+                        <a href="https://s.click.aliexpress.com/e/_c41VwCzH" target="_blank"><img src="//ae01.alicdn.com/kf/S0e7540661597499b99e1da6778736e93l.jpg_140x140.jpg" /></a>
+                        <p>2025 Military Offline map 1000mAh Battery Smart Watch</p>
+                        <button class="add-to-cart">Add to Cart - $199.99</button>
+                    </div>
+                    <div class="card">
+                        <a href="https://s.click.aliexpress.com/e/_c34xQo8j" target="_blank"><img src="//ae01.alicdn.com/kf/S4a2b5032a5984820b22e749c6dca4231N.jpg_140x140.jpg" /></a>
+                        <p>2025 Military Offline map 1000mAh Battery Smart Watch</p>
+                        <button class="add-to-cart">Add to Cart - $220.00</button>
+                    </div>
+                    <div class="card">
+                        <a href="https://s.click.aliexpress.com/e/_c3gapvMJ" target="_blank"><img src="//ae01.alicdn.com/kf/S9e427f454cdd4108a909d4f9b3c31716Q.jpg_140x140.jpg" /></a>
+                        <p>2025 Military Offline map 1000mAh Battery Smart Watch</p>
+                        <button class="add-to-cart">Add to Cart - $20.99</button>
+                    </div>
+                    <div class="card">
+                        <a href="https://s.click.aliexpress.com/e/_c3Q0SPex" target="_blank"><img src="//ae01.alicdn.com/kf/S24b48031f621404cb9467bfbecbf689ad.jpg_350x350.jpg" /></a>
+                        <p>2025 Military Offline map 1000mAh Battery Smart Watch</p>
+                        <button class="add-to-cart">Add to Cart - $199.99</button>
+                    </div>
+                    <div class="card">
+                        <a href="https://s.click.aliexpress.com/e/_c2vQ0HTl" target="_blank"><img src="//ae01.alicdn.com/kf/S6b1f9ae353d940ccb8f259ac9d257bc75.jpg_350x350.jpg" /></a>
+                        <p>2025 Military Offline map 1000mAh Battery Smart Watch</p>
+                        <button class="add-to-cart">Add to Cart - $18.99</button>
+                    </div>
+                    <div class="card">
+                        <a href="https://s.click.aliexpress.com/e/_c3VFQ2p5" target="_blank"><img src="//ae01.alicdn.com/kf/Sa9882a6e90c34ddfb0a3c91dc29178e1g.jpg_350x350.jpg" /></a>
+                        <p>2025 Military Offline map 1000mAh Battery Smart Watch</p>
+                        <button class="add-to-cart">Add to Cart - $199.99</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
